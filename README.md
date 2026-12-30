@@ -4,9 +4,9 @@ An independent, public GitHub Pages deployment of the source repository aixaria0
 
 - Upstream source: https://github.com/aixaria0/Rholox (main)
 - Hosting repository: https://github.com/aixaria0/rholox-web (main)
-- Pre-DNS preview: https://aixaria0.github.io/rholox-web/
-- Intended custom domain: https://rholox.com
-- Existing separate deployment: https://sunaria.si/Rholox/ (left unchanged)
+- GitHub Pages project address: `https://aixaria0.github.io/rholox-web/` (currently redirects to the intended domain over HTTP)
+- Intended custom domain: `rholox.com` (HTTPS certificate validation pending)
+- Existing separate HTTPS preview: https://sunaria.si/Rholox/ (reachable; left unchanged)
 
 ## Automated build
 
